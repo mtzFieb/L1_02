@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Exercício 2</title>
+</head>
+
+<body>
+
+    <h1>Dia da Semana</h1>
+
+    <form action="/consultar" method="POST">
+
+        <label>Número:</label>
+
+        <input
+            type="number"
+            name="dia">
+
+        <button type="submit">
+            Consultar
+        </button>
+
+    </form>
+
+    <hr>
+
+    <% erros.forEach(erro => { %>
+
+        <p><%= erro.msg %></p>
+
+    <% }) %>
+
+    <% if(resultado){ %>
+
+        <h2>
+            <%= resultado %>
+        </h2>
+
+    <% } %>
+
+</body>
+
+</html>
